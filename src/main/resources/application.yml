@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/appdb
+    username: appuser
+    password: apppass
+  jpa:
+   hibernate:
+     ddl-auto: update    #auto-create/update tables 
+   show-sql: true        #log SQL
+server:
+   port: 8080
