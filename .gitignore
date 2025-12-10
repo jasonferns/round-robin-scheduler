@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+/target/
+/.settings/
+/.classpath
+/.project
+/.idea/
+/.vscode/
